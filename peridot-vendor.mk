@@ -1700,6 +1700,9 @@ PRODUCT_PACKAGES += \
     libasphere \
     libdlbvol \
     libhwdap \
+    libqcbassboost \
+    libqcreverb \
+    libqcvirt \
     libquasar \
     libspatializer \
     libswgamedap \
